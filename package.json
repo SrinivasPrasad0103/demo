@@ -1,0 +1,16 @@
+{
+  "name": "zepto-scrapper",
+  "version": "1.0.0",
+  "description": "Zepto product price scraper across Bangalore pincodes using Playwright",
+  "main": "scraper.js",
+  "scripts": {
+    "start": "node scraper.js",
+    "test": "npx playwright test"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0"
+  }
+}

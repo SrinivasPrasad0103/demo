@@ -1,0 +1,312 @@
+{
+  "searchTerm": "milk",
+  "timestamp": "2026-02-10T07:16:43.577Z",
+  "results": [
+    {
+      "pincode": "560001",
+      "area": "GPO Bangalore",
+      "productsFound": 5,
+      "products": [
+        {
+          "name": "Milky Mist Lactose Free Milk",
+          "price": "₹29",
+          "quantity": "ADD₹29Milky Mist Lactose Free Milk1 pack (250 ml)Premium4.5(282)15 mins"
+        },
+        {
+          "name": "Nandini Standardized Fresh Milk | Pouch",
+          "price": "₹27",
+          "quantity": "ADD₹27Nandini Standardized Fresh Milk | Pouch1 pack (500 ml)4.9(318.4k)15 mins"
+        },
+        {
+          "name": "Sid's Farm High Protein Fresh Milk | 25g Protein | Bottle",
+          "price": "₹95",
+          "quantity": "ADD₹95₹99₹4OFFSid's Farm High Protein Fresh Milk | 25g Protein | Bottle1 pc (250 ml)4.2(30)15 mins"
+        },
+        {
+          "name": "Amul Taaza Homogenised Toned Milk (Tetra Pack)",
+          "price": "₹16",
+          "quantity": "ADD₹16Amul Taaza Homogenised Toned Milk (Tetra Pack)1 pack (200 ml)4.9(92.8k)15 mins"
+        },
+        {
+          "name": "Nandini Goodlife Toned UHT Milk (Fino Pouch)",
+          "price": "₹31",
+          "quantity": "ADD₹31Nandini Goodlife Toned UHT Milk (Fino Pouch)1 pack (500 ml)4.7(37.4k)15 mins"
+        }
+      ]
+    },
+    {
+      "pincode": "560002",
+      "area": "Jalahalli",
+      "productsFound": 5,
+      "products": [
+        {
+          "name": "Milky Mist Lactose Free Milk",
+          "price": "₹29",
+          "quantity": "ADD₹29Milky Mist Lactose Free Milk1 pack (250 ml)Premium4.5(282)10 mins"
+        },
+        {
+          "name": "Nandini Toned Fresh Milk | Pouch",
+          "price": "₹24",
+          "quantity": "ADD₹24Nandini Toned Fresh Milk | Pouch1 pack (500 ml)4.8(218.2k)10 mins"
+        },
+        {
+          "name": "Akshayakalpa Organic High Protein Cow Fresh Milk | 25g Protein | Tetrapack",
+          "price": "₹95",
+          "quantity": "ADD₹95₹100₹5OFFAkshayakalpa Organic High Protein Cow Fresh Milk | 25g Protein | Tetrapack1 pack (250 ml)4.2(229)10 mins"
+        },
+        {
+          "name": "Nandini Standardized Fresh Milk | Pouch",
+          "price": "₹27",
+          "quantity": "ADD₹27Nandini Standardized Fresh Milk | Pouch1 pack (500 ml)4.9(318.4k)10 mins"
+        },
+        {
+          "name": "Amul Taaza Homogenised Toned Milk (Tetra Pack)",
+          "price": "₹16",
+          "quantity": "ADD₹16Amul Taaza Homogenised Toned Milk (Tetra Pack)1 pack (200 ml)4.9(92.8k)10 mins"
+        }
+      ]
+    },
+    {
+      "pincode": "560003",
+      "area": "Rajajinagar",
+      "productsFound": 5,
+      "products": [
+        {
+          "name": "Akshayakalpa Organic High Protein Cow Fresh Milk | 25g Protein | Tetrapack",
+          "price": "₹95",
+          "quantity": "ADD₹95₹100₹5OFFAkshayakalpa Organic High Protein Cow Fresh Milk | 25g Protein | Tetrapack1 pack (250 ml)4.2(229)"
+        },
+        {
+          "name": "Nandini Standardized Fresh Milk | Pouch",
+          "price": "₹27",
+          "quantity": "ADD₹27Nandini Standardized Fresh Milk | Pouch1 pack (500 ml)4.9(318.4k)"
+        },
+        {
+          "name": "Milky Mist Lactose Free Milk",
+          "price": "₹29",
+          "quantity": "ADD₹29Milky Mist Lactose Free Milk1 pack (250 ml)Premium4.5(282)"
+        },
+        {
+          "name": "Amul Taaza Homogenised Toned Milk (Tetra Pack)",
+          "price": "₹16",
+          "quantity": "ADD₹16Amul Taaza Homogenised Toned Milk (Tetra Pack)1 pack (200 ml)4.9(92.8k)"
+        },
+        {
+          "name": "Sid's Farm High Protein Fresh Milk | 25g Protein | Bottle",
+          "price": "₹95",
+          "quantity": "ADD₹95₹99₹4OFFSid's Farm High Protein Fresh Milk | 25g Protein | Bottle1 pc (250 ml)4.2(30)"
+        }
+      ]
+    },
+    {
+      "pincode": "560004",
+      "area": "Malleswaram",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.waitForTimeout: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560005",
+      "area": "Frazer Town",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560008",
+      "area": "Shivajinagar",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560009",
+      "area": "Richmond Town",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560010",
+      "area": "Langford Town",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560011",
+      "area": "Jayanagar",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560016",
+      "area": "Seshadripuram",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560017",
+      "area": "Sadashivanagar",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560018",
+      "area": "Wilson Garden",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560019",
+      "area": "Banashankari",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560020",
+      "area": "Rajajinagar Industrial Town",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560024",
+      "area": "Hebbal",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560025",
+      "area": "Chamrajpet",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560027",
+      "area": "Ulsoor",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560029",
+      "area": "Benson Town",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560030",
+      "area": "Adugodi",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560034",
+      "area": "Koramangala",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560038",
+      "area": "Indiranagar",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560041",
+      "area": "Whitefield",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560043",
+      "area": "Marathahalli",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560047",
+      "area": "HSR Layout",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560066",
+      "area": "BTM Layout",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560068",
+      "area": "Bellandur",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560076",
+      "area": "Electronic City",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560078",
+      "area": "Sarjapur Road",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560085",
+      "area": "Mahadevapura",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560095",
+      "area": "Yelahanka",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560097",
+      "area": "Thanisandra",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560100",
+      "area": "Hennur",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    },
+    {
+      "pincode": "560103",
+      "area": "Hoodi",
+      "productsFound": 0,
+      "products": [],
+      "error": "page.goto: Target page, context or browser has been closed"
+    }
+  ]
+}
